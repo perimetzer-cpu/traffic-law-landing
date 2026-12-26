@@ -50,7 +50,7 @@
       })})
       .catch(function(){
         btn.disabled=false;btn.textContent=label;
-        err.innerHTML='השליחה נכשלה. אפשר לשלוח ב־<a href="https://wa.me/972528822044">WhatsApp</a> או להתקשר ל־03-940-5151.';
+        err.innerHTML='השליחה נכשלה. אפשר לשלוח ב־<a href="https://wa.me/972528822044">WhatsApp</a> או להתקשר ל־03-940-5151 או ל־052-882-0000.';
         err.hidden=false;
       });
     });

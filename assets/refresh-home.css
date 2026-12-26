@@ -1,0 +1,201 @@
+/* pms.co.il — רענון עמוד הבית: דרך אחת עוברת בכל העמוד, בלי קופסאות */
+:root{--g0:#c99542;--g1:#f0c873;--pearl:#f5f2eb;--mist:#b7c2d1;--dim:#8b98a9;--hair:rgba(218,226,236,.14);--W:min(1200px,calc(100vw - 240px))}
+/* ---------- ראש העמוד ---------- */
+.mg-card{top:auto;bottom:calc(96px + 9vh);width:54%;max-width:800px;padding:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+h1.mg-eyebrow{font-size:17px;letter-spacing:.02em;color:var(--mist);font-weight:500}
+.mg-erule{display:none}
+.mg-h1{font-weight:800;font-size:clamp(46px,6.3vw,96px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 0;text-wrap:nowrap}
+.mg-meta{margin-top:30px;font-size:18px}
+.mg-cta{margin-top:34px;justify-content:flex-end}
+.mg-btn.gold,.mg-btn.glass{flex:none;min-width:220px}
+.mg-btn.glass{background:none;border-color:rgba(222,183,112,.5)}
+.r-proof{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:34px 0 0;color:var(--mist);font-size:16px}
+.r-proof b{font:500 30px/1 "Bodoni Moda",Georgia,serif;color:var(--g1)}
+.r-proof span{color:var(--g1);letter-spacing:.08em;font-size:14px}
+.r-proof q{quotes:"”" "“";color:var(--pearl)}
+.r-proof a{color:var(--g1);text-decoration:underline;text-decoration-color:rgba(201,149,66,.5);text-underline-offset:5px}
+.r-what{position:absolute;z-index:6;bottom:0;inset-inline:clamp(22px,3.4vw,58px);height:96px;display:grid;grid-template-columns:auto repeat(4,1fr);align-items:stretch;border-top:1px solid var(--hair)}
+.r-what b{display:flex;align-items:center;padding-inline-end:44px;font-size:17px;font-weight:500;color:var(--mist)}
+.r-what a{position:relative;display:flex;align-items:center;font-size:19px;font-weight:700;color:var(--pearl);padding-inline-start:26px;transition:color .2s}
+.r-what a::before{content:"";position:absolute;inset-inline:0;top:-1px;height:2px;background:var(--g1);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.r-what a:hover{color:var(--g1)}.r-what a:hover::before{transform:scaleX(1)}
+
+/* ---------- גוף ---------- */
+.r{position:relative;display:block;background:linear-gradient(180deg,#010711 0,#04142a 14%,#020b18 30%,#051a33 52%,#020b18 72%,#041630 100%);color:var(--mist);overflow:clip}
+.r h2{margin:0;font-weight:800;font-size:clamp(38px,5.2vw,78px);line-height:1.06;letter-spacing:-.032em;color:var(--pearl);text-wrap:balance}
+.r p{text-wrap:pretty}
+.r>section{position:relative;z-index:1;width:var(--W);margin:0 auto;padding:170px 0}
+.r-head{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end;margin-bottom:76px}
+.r-head p{margin:0 0 8px;font-size:19px;line-height:1.7}
+.textLink{display:inline-flex;align-items:center;min-height:44px;color:var(--g1);font-weight:600;text-decoration:underline;text-decoration-color:rgba(201,149,66,.5);text-underline-offset:7px;transition:text-decoration-color .2s}
+.textLink:hover{text-decoration-color:var(--g1)}
+.r a:focus-visible,.r button:focus-visible,.r input:focus-visible,.r-what a:focus-visible{outline:2px solid var(--g1);outline-offset:4px;border-radius:4px}
+/* הדרך */
+.r-road{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+.r-road path{fill:none;stroke-linecap:round}
+.r-road .bed{stroke:rgba(201,149,66,.2);stroke-width:2;stroke-dasharray:2 11}
+.r-road .lit{stroke:var(--g1);stroke-width:3}
+.r-road .halo{fill:rgba(240,200,115,.2)}
+.r-road .lamp{fill:#fff3da}
+
+/* אודות */
+.r>.r-about{width:100%;padding:0 max(120px,calc((100vw - 1200px)/2)) 0 0;display:grid;grid-template-columns:minmax(0,1fr) 44vw;gap:7vw;min-height:940px;align-items:center}
+.r-about figure{order:2;margin:0;align-self:stretch;position:relative;min-height:940px}
+.r-about img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 34%),linear-gradient(0deg,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(270deg,transparent 0,#000 34%),linear-gradient(0deg,transparent 0,#000 22%);mask-composite:intersect}
+.r-aboutTxt{padding:190px 0 150px}
+.r-about .aboutCopy{margin-top:40px;font-size:18px;line-height:1.9;color:var(--mist)}
+.r-about .aboutCopy p{margin:0 0 20px}
+.r-about .aboutCopy p:first-child{font-size:23px;line-height:1.65;color:var(--pearl)}
+.r-one{margin:26px 0 0;padding-top:28px;border-top:1px solid var(--hair);font-size:18px;line-height:1.8}
+.r-one strong{display:block;font-size:28px;font-weight:800;letter-spacing:-.015em;color:var(--g1);margin-bottom:6px}
+
+/* ביקורות */
+.r-revs{display:grid;grid-template-columns:300px minmax(0,1fr);gap:70px}
+.r-score b{display:block;font:500 clamp(120px,14vw,208px)/.8 "Bodoni Moda",Georgia,serif;color:var(--g1);letter-spacing:-.05em;margin-inline-start:-6px}
+.r-score span{display:block;margin:34px 0 8px;color:var(--g1);font-size:22px;letter-spacing:.12em}
+.r-score a{display:inline-flex;align-items:center;min-height:44px;color:var(--pearl);text-decoration:underline;text-decoration-color:rgba(201,149,66,.5);text-underline-offset:6px}
+.r-revs figure{margin:0}.r-revs blockquote{margin:0;color:var(--pearl);text-wrap:pretty}
+.r-revs figcaption{margin-top:16px;color:var(--g1);font-weight:600;font-size:16px}
+.r-revs .big{margin-top:48px}.r-revs .big blockquote{font-size:clamp(24px,2.5vw,36px);line-height:1.5;font-weight:400}
+.r-revs .two{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;margin-top:56px;padding-top:40px;border-top:1px solid var(--hair)}
+.r-revs .two blockquote{font-size:19px;line-height:1.7;color:var(--mist)}
+
+/* תחומי עיסוק */
+.r-area{position:relative;display:grid;grid-template-columns:1.15fr 1fr 150px;gap:40px;align-items:center;padding:40px 0;border-top:1px solid var(--hair);overflow:hidden}
+.r-area:last-child{border-bottom:1px solid var(--hair)}
+.r-area::before{content:"";position:absolute;inset:0;background:radial-gradient(520px circle at var(--mx,70%) var(--my,50%),rgba(240,200,115,.13),transparent 65%);opacity:0;transition:opacity .4s}
+.r-area:hover::before{opacity:1}
+.r-area>*{position:relative}
+.r-area h3{margin:0;font-size:clamp(34px,4.5vw,66px);font-weight:800;letter-spacing:-.032em;line-height:1.05;color:var(--pearl);transition:color .3s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.r-area:hover h3{color:var(--g1);transform:translateX(-16px)}
+.r-area p{margin:0;font-size:18px;line-height:1.7;max-width:36ch}
+.r-area span{justify-self:end;color:var(--g1);font-weight:600;text-decoration:underline;text-decoration-color:rgba(201,149,66,.5);text-underline-offset:7px}
+.r-area i{position:absolute;left:12%;top:50%;width:250px;height:250px;transform:translateY(-50%) rotate(-8deg);color:rgba(240,200,115,0);transition:color .5s,transform .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.r-area i svg{width:100%;height:100%;stroke-width:.7}
+.r-area:hover i{color:rgba(240,200,115,.13);transform:translateY(-50%)}
+
+/* דרך הטיפול */
+.r>.r-process{width:min(1320px,calc(100vw - 200px));padding-bottom:210px}
+#steps{display:grid;grid-template-columns:repeat(6,1fr);padding-top:30px}
+.r-step{text-align:center;padding:0 12px}
+.r-step:nth-child(even){transform:translateY(74px)}
+.r-step b{display:grid;place-items:center;width:88px;height:88px;margin:0 auto 24px;border-radius:50%;background:#04152b;border:2px solid rgba(201,149,66,.45);font:500 38px/1 "Bodoni Moda",Georgia,serif;color:var(--g0);transition:background .5s,color .5s,border-color .5s,box-shadow .5s}
+.r-step.on b{background:var(--g1);border-color:var(--g1);color:#1c1308;box-shadow:0 0 0 10px rgba(240,200,115,.13)}
+.r-step h3{margin:0 0 8px;font-size:21px;font-weight:700;color:var(--pearl);text-wrap:balance}
+.r-step p{margin:0;font-size:16px;line-height:1.6}
+
+/* נקודות */
+.r-points{display:grid;grid-template-columns:1fr 1fr;gap:20px 70px;align-items:end}
+.r-pTxt p{font-size:19px;line-height:1.75;min-height:7em;margin:28px 0 6px;max-width:42ch}
+.r-pNum{text-align:center}
+.r-pNum output{display:block;font-size:clamp(170px,23vw,340px);font-weight:200;line-height:.82;letter-spacing:-.06em;font-variant-numeric:tabular-nums;color:var(--tone,#c9a65f);transition:color .4s}
+.r-pNum strong{display:block;margin-top:34px;font-size:25px;font-weight:700;color:var(--pearl)}
+.r-pScale{grid-column:1/-1;margin-top:46px}
+.r-pScale input{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(var(--tone),var(--tone)) right center/var(--p,15%) 4px no-repeat,linear-gradient(rgba(218,226,236,.2),rgba(218,226,236,.2)) center/100% 4px no-repeat;cursor:grab}
+.r-pScale input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--pearl);border:8px solid var(--tone);box-shadow:0 0 0 9px rgba(240,200,115,.12)}
+.r-pScale input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--pearl);border:8px solid var(--tone)}
+.ticks{position:relative;height:30px;margin:4px 17px 0;font-size:16px;font-variant-numeric:tabular-nums;color:var(--dim)}
+.ticks i{position:absolute;font-style:normal;transform:translateX(50%)}
+.r-points small{grid-column:1/-1;font-size:14px;color:var(--dim)}
+
+/* שאלות */
+.r-faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.r-faq>div:first-child{position:sticky;top:130px}
+.r-faq .faqIntro{font-size:18px;line-height:1.75;margin:24px 0 0;max-width:32ch}
+.r .accordion article{border-top:1px solid var(--hair)}.r .accordion article:last-child{border-bottom:1px solid var(--hair)}
+.r .accordion button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:84px;padding:20px 0;background:none;border:0;text-align:start;font:600 21px/1.4 "Heebo",Arial,sans-serif;color:var(--pearl);cursor:pointer;transition:color .2s}
+.r .accordion button:hover{color:var(--g1)}
+.r .accordion button b{position:relative;flex:none;width:20px;height:20px}
+.r .accordion button b::before,.r .accordion button b::after{content:"";position:absolute;inset:9px 0;background:var(--g1);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.r .accordion button b::after{transform:rotate(90deg)}.r .accordion .open b::after{transform:rotate(0)}
+.r .answer{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1),visibility .4s}
+.r .open .answer{grid-template-rows:1fr;visibility:visible}
+.r .answer p{overflow:hidden;margin:0;font-size:18px;line-height:1.85;max-width:62ch}.r .open .answer p{padding-bottom:30px}
+
+/* מדריכים */
+.r-gcols{display:grid;grid-template-columns:repeat(4,1fr);gap:44px}
+.r-gcols h3{margin:0 0 12px;padding-bottom:16px;border-bottom:2px solid var(--g0);font-size:20px;font-weight:700;color:var(--g1)}
+.r-gcols a{display:flex;align-items:center;min-height:52px;font-size:17px;line-height:1.4;color:var(--pearl);border-bottom:1px solid var(--hair);transition:color .2s,padding .3s cubic-bezier(.2,.7,.2,1)}
+.r-gcols a:hover{color:var(--g1);padding-inline-start:10px}
+.r-gcols a.all{color:var(--g1);font-weight:600}
+
+/* קשר */
+.r-contact{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start;padding-bottom:200px!important}
+.r-contact .contactInfo>p{font-size:18px;line-height:1.8;margin:26px 0 0}
+.r-tel{display:grid;gap:2px}
+.r-tel a{font-size:clamp(34px,3.9vw,56px);font-weight:300;letter-spacing:-.02em;line-height:1.3;color:var(--pearl);font-variant-numeric:tabular-nums;width:max-content;transition:color .2s}
+.r-tel a:hover{color:var(--g1)}
+.r-adr a{color:var(--g1)}
+.r .form{display:grid;grid-template-columns:1fr 1fr;gap:30px 28px;padding:10px 0 0;background:none;box-shadow:none}
+.r .form label{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--mist)}
+.r .form input,.r .form select,.r .form textarea{min-height:56px;padding:12px 0;border:0;border-bottom:1px solid rgba(218,226,236,.32);border-radius:0;background:none;color:var(--pearl);font:400 19px "Heebo",Arial,sans-serif;transition:border-color .2s}
+.r .form select option{background:#04142a}
+.r .form textarea{min-height:92px;resize:vertical}
+.r .form ::placeholder{color:#76869a;opacity:1}
+.r .form input:focus,.r .form select:focus,.r .form textarea:focus{outline:0;border-bottom-color:var(--g1);box-shadow:0 1px 0 var(--g1)}
+.r .form .bad{border-bottom-color:#e39a9a}.r .form .fieldErr,.r .formErr{color:#e39a9a;font-size:14px}
+.r .form button.primary{min-height:66px;border-radius:9px;background:linear-gradient(125deg,#c08a3a 0%,#f1c772 60%,#dcae5f 100%);color:#1c1308;font-size:19px}
+.r .form small{font-size:14px;line-height:1.7;color:var(--dim)}
+.r .formOk b{color:var(--pearl)}.r .formOk p{color:var(--mist)}.r .formOk i{border-color:var(--g0);color:var(--g1)}
+body>footer{font-size:14px;line-height:1.8;border-top:1px solid var(--hair);color:var(--dim)}
+body>footer strong{color:var(--pearl)}
+
+@media(max-width:1180px) and (min-width:1025px){.mg-menu{gap:17px;font-size:14px}.r-gcols{grid-template-columns:repeat(2,1fr)}.r-step h3{font-size:18px}.r-step p{font-size:15px}}
+/* ---------- טאבלט וטלפון ---------- */
+@media(max-width:1024px){
+ :root{--W:calc(100vw - 112px)}
+ .mg{background:#010711}
+ .mg-portrait{inset:0 0 auto;width:100%;height:min(74svh,760px);opacity:1;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 46%);mask-image:linear-gradient(0deg,transparent 0,#000 46%)}
+ .mg-portrait img{object-position:50% 8%}.mg-portrait:after{background:linear-gradient(180deg,rgba(1,7,17,.72),transparent 22%)}
+ .mg-frame{padding:min(50svh,520px) 56px 0}
+ .mg-card{width:100%;max-width:none;margin:0}
+ .r-what{position:static;height:auto;grid-template-columns:1fr 1fr;margin-top:44px;gap:0 28px;border:0}
+ .r-what b{grid-column:1/-1;padding:0 0 10px}.r-what a{min-height:62px;padding:0;border-top:1px solid var(--hair)}
+ .r>section{padding:110px 0}
+ .r>.r-about{width:100%;padding:0;display:block}.r-about figure{min-height:0;height:min(100vw,760px)}
+ .r-about img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 30%);mask-image:linear-gradient(0deg,transparent 0,#000 30%)}
+ .r-aboutTxt{padding:0 56px 40px;margin-top:-50px;position:relative}
+ .r-head{grid-template-columns:1fr;gap:18px;margin-bottom:46px}
+ .r-revs{grid-template-columns:1fr;gap:44px}
+ .r-area{grid-template-columns:1fr auto;gap:10px 24px;padding:30px 0}.r-area p{grid-column:1/-1;max-width:none}.r-area span{grid-area:1/2}.r-area i{display:none}
+ .r>.r-process{width:var(--W);padding-bottom:110px}
+ #steps{grid-template-columns:1fr;gap:40px;padding:0}.r-step,.r-step:nth-child(even){display:grid;grid-template-columns:72px 1fr;gap:0 22px;text-align:start;transform:none;padding:0}
+ .r-step b{grid-row:1/3;width:72px;height:72px;margin:0;font-size:31px}.r-step h3{align-self:end;margin:0 0 4px}
+ .r-faq{grid-template-columns:1fr;gap:36px}.r-faq>div:first-child{position:static}
+ .r-gcols{grid-template-columns:1fr 1fr}
+ .r-contact{grid-template-columns:1fr;gap:50px;padding-bottom:130px!important}
+}
+@media(max-width:600px){
+ :root{--W:calc(100vw - 60px)}
+ .r>section{margin:0 24px 0 auto;margin-inline:36px 24px}
+ .mg-frame{padding:47svh 24px 0}
+ .mg-portrait{height:66svh}
+ .mg-h1{font-size:clamp(38px,11.4vw,50px)}
+ h1.mg-eyebrow{font-size:16px}
+ .mg-meta{margin-top:20px;font-size:15px;gap:10px;justify-content:flex-start}
+ .mg-cta{margin-top:26px;gap:12px}.mg-btn.gold,.mg-btn.glass{min-width:0;width:100%}
+ .r-proof{margin-top:26px}
+ .r-what a{font-size:17px}
+ .r>section{padding:88px 0}
+ .r>.r-about{margin:0}.r-about figure{height:118vw}.r-aboutTxt{padding:0 36px 30px 24px}
+ .r-about .aboutCopy{margin-top:26px;font-size:17px}.r-about .aboutCopy p:first-child{font-size:20px}
+ .r-revs .two{grid-template-columns:1fr;gap:34px;margin-top:38px;padding-top:32px}.r-revs .big{margin-top:30px}
+ .r-area span{font-size:15px}.r-area p{font-size:17px}
+ .r>.r-process{margin-inline:14px 24px;width:auto}#steps{gap:34px}.r-process .r-head{margin-inline-start:22px}.r-step,.r-step:nth-child(even){grid-template-columns:60px 1fr;gap:0 18px}.r-step b{width:60px;height:60px;font-size:27px}
+ .r-points{grid-template-columns:1fr}.r-pTxt p{min-height:8.6em;font-size:17px;margin-top:20px}.r-pNum{order:-1}.r-pTxt{order:-2}.r-pTxt .textLink{margin-top:4px}
+ .r .accordion button{font-size:18px;min-height:74px}.r .answer p{font-size:17px}
+ .r-gcols{grid-template-columns:1fr;gap:40px}
+ .r .form{grid-template-columns:1fr;gap:24px}.r .form label,.r .form button{grid-column:1}
+ .r-road .lit{stroke-width:2.5}
+ .mobileBar a{font-size:15px;font-weight:600}.mobileBar a:last-child{background:linear-gradient(125deg,#c08a3a,#f1c772 60%,#dcae5f);color:#1c1308}
+}
+@media(prefers-reduced-motion:reduce){.r *,.r-what a::before{transition:none!important}.r-road .halo,.r-road .lamp{display:none}}
+/* הסרגל העליון נשאר מעל גוף העמוד */
+.mg{z-index:3}
+.mg-cta{flex-direction:row;justify-content:flex-start}
+@media(max-width:1024px){
+ .mg-portrait:after{background:linear-gradient(180deg,rgba(1,7,17,.78),transparent 24%),linear-gradient(270deg,rgba(2,12,26,.93) 0,rgba(2,12,26,.6) 22%,transparent 46%)}
+ .r-about img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 30%,#000 82%,transparent 100%);mask-image:linear-gradient(0deg,transparent 0,#000 30%,#000 82%,transparent 100%)}
+ h1.mg-eyebrow{color:var(--pearl)}
+}
+@media(max-width:600px){.mg-cta{flex-direction:column}.r-what a{font-size:16px;letter-spacing:-.01em}.r-what{gap:0 20px}}
