@@ -337,3 +337,7 @@ body.navOpen{overflow:hidden}
 .hero .byline a:hover{text-decoration-color:var(--gold2)}
 .hero .byline span{font-variant-numeric:tabular-nums}
 footer p a{display:inline-block;padding:4px 0}
+
+/* ===== תיקוני תקינות 26.12.2026 ===== */
+.gForm .submit{border:0;font:700 16px "Heebo",Arial,sans-serif;cursor:pointer}
+.waFab{inset-inline-start:auto;inset-inline-end:24px}
