@@ -10,7 +10,7 @@
   var toc=document.createElement('details');toc.className='toc';toc.innerHTML='<summary>בעמוד הזה</summary><ol></ol>';var ol=toc.lastChild;
   hs.forEach(function(h,i){h.id=h.id||'s'+(i+1);var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.append(a);ol.append(li)});
   wrap.append(toc,art);
-  var mq=matchMedia('(min-width:1025px)'),set=function(){toc.open=mq.matches};set();mq.addEventListener('change',set);
+  var mq=matchMedia('(min-width:1180px)'),set=function(){toc.open=mq.matches};set();mq.addEventListener('change',set);
   toc.addEventListener('click',function(e){if(e.target.tagName==='A'&&!mq.matches)toc.open=false});
   var lis=ol.children,t=false;
   function upd(){t=false;var k=-1;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<innerHeight*.4)k=i});
