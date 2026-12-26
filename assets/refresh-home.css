@@ -199,3 +199,5 @@ body>footer strong{color:var(--pearl)}
  h1.mg-eyebrow{color:var(--pearl)}
 }
 @media(max-width:600px){.mg-cta{flex-direction:column}.r-what a{font-size:16px;letter-spacing:-.01em}.r-what{gap:0 20px}}
+/* מסכי מחשב נמוכים: גם «מה קרה?» נכנס למסך הראשון */
+@media(min-width:1025px) and (max-height:840px){.mg{min-height:max(620px,100svh)!important}.mg-frame{min-height:0}.r-what{height:78px}.mg-card{bottom:calc(78px + 5vh)}.mg-h1{font-size:clamp(44px,min(5.6vw,10.4vh),84px);margin-top:12px}.mg-meta{margin-top:20px}.mg-cta{margin-top:24px}.r-proof{margin-top:22px}}
