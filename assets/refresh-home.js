@@ -55,7 +55,7 @@
   main.querySelectorAll('.r-area').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',e.clientX-r.left+'px');el.style.setProperty('--my',e.clientY-r.top+'px')})});
 
   /* סולם הנקודות: אותן מדרגות כמו במחשבון המלא */
-  var T=[[0,'אין אמצעי תיקון בשלב זה','הנקודות רשומות במרשם, אך טרם הופעל אמצעי תיקון.','#75B7A8'],[12,'קורס נהיגה נכונה בסיסי','נדרש קורס עיוני ומעבר מבחן בסיומו.','#D9B15F'],[24,'קורס נהיגה נכונה מתקדם','נדרש קורס ייעודי נוסף ומעבר מבחן בסיומו.','#EDB65A'],[36,'פסילה ל־3 חודשים ותאוריה','רשות הרישוי צפויה להטיל פסילה ולדרוש מעבר מבחן עיוני.','#E08A6C'],[72,'פסילה ל־9 חודשים','בדיקות במרב״ד, מבחן עיוני ומבחן מעשי כתנאי לחידוש הרישיון.','#E8765C']];
+  var T=[[0,'אין אמצעי תיקון בשלב זה','הנקודות רשומות במרשם, אך טרם הופעל אמצעי תיקון.','#75B7A8'],[12,'קורס נהיגה נכונה בסיסי','נדרש קורס עיוני ומעבר מבחן בסיומו.','#D9B15F'],[24,'קורס נהיגה נכונה מתקדם','נדרש קורס ייעודי נוסף ומעבר מבחן בסיומו.','#EDB65A'],[36,'פסילה ל־3 חודשים ותיאוריה','רשות הרישוי צפויה להטיל פסילה ולדרוש מעבר מבחן עיוני.','#E08A6C'],[72,'פסילה ל־9 חודשים','בדיקות במרב״ד, מבחן עיוני ומבחן מעשי כתנאי לחידוש הרישיון.','#E8765C']];
   var sec=document.getElementById('points'),r=document.getElementById('rpRange'),$=function(i){return document.getElementById(i)};
   sec.querySelector('.ticks').innerHTML=[0,12,24,36,72].map(function(n){return '<i style="right:'+n/80*100+'%">'+n+'</i>'}).join('');
   function show(){var v=+r.value,i=0;T.forEach(function(t,k){if(v>=t[0])i=k});var gap=T[i+1]?T[i+1][0]-v:0;

@@ -549,7 +549,7 @@
         <div class="tiltWrap">
           <div class="calcPanel" id="calcPanel">
             <div class="panelHead">
-              <h2>מצב הרישיון שלך, בזמן אמת</h2>
+              <h2>מצב הרישיון שלכם, בזמן אמת</h2>
               <span class="liveChip"><i aria-hidden="true"></i>המערכת פעילה</span>
             </div>
 
@@ -651,7 +651,7 @@
       <div class="aiInner">
         <div class="aiHead">
           <p class="aiKick"><span class="aiBadge">AI</span> לא בטוחים בכמה נקודות?</p>
-          <h2>או, תנו ל־AI לקרוא את <em>תדפיס הניקוד</em></h2>
+          <h2>אפשר גם לתת ל־AI לקרוא את <em>תדפיס הניקוד</em></h2>
           <p class="aiSub">במקום להזין ידנית למעלה, אפשר להעלות את התדפיס הרשמי מרשות הרישוי, והמערכת תזהה את העבירות, המועדים והניקוד התקף ותחזיר תובנות מותאמות אישית ותוכנית פעולה.</p>
         </div>
         <div class="aiPanel">
@@ -690,7 +690,7 @@
               <div class="aiReview" id="ai_review"></div>
               <label class="aiConsent" id="ai_consentRow">
                 <input type="checkbox" id="ai_consent">
-                <span>אני מסכים/ה שפרטיי (שם, ת.ז, טלפון) יישלחו למשרד לצורך המשך טיפול, ושהתדפיס יעובד לניתוח אוטומטי חד־פעמי. הקובץ אינו נשמר. <a href="#aiDisc">פרטים</a></span>
+                <span>אני מסכים/ה שפרטיי (שם, ת״ז, טלפון) יישלחו למשרד לצורך המשך טיפול, ושהתדפיס יעובד לניתוח אוטומטי חד־פעמי. הקובץ אינו נשמר. <a href="#aiDisc">פרטים</a></span>
               </label>
               <input type="text" id="ai_company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;border:0;padding:0">
               <div class="aiNav"><button class="aiGhost" id="ai_back3" type="button">→ חזרה</button><button class="aiBtn aiSubmit aiPulse" id="ai_submit" type="button">שליחה לניתוח &nbsp;↑</button></div>
@@ -762,7 +762,7 @@
     <section class="knowSec" id="knowledge" style="background:linear-gradient(180deg,#03101E,#010711);padding-top:0">
       <div class="inner">
         <p class="secKick">ידע משפטי</p>
-        <h2>נקודות זה לא בית משפט</h2>
+        <h2>הנקודות אינן נרשמות בבית המשפט</h2>
         <div class="cols">
           <div>
             <p>הנקודות נרשמות בידי <b>רשות הרישוי (משרד התחבורה)</b>, לא בידי בית המשפט ולא בידי המשטרה. וזה החלק שרוב הנהגים לא יודעים: <a href="/traffic-ticket">תשלום דוח</a> כמוהו ככלל כהודאה והרשעה, והנקודות נרשמות אוטומטית. לכן לעולם לא משלמים דוח לפני שבודקים כמה נקודות מתלוות אליו. הסבר מלא במדריך <a href="/points-system">שיטת הניקוד</a>.</p>
@@ -840,7 +840,7 @@
      nextThreshold:36,color:'#D3AB63',tone:'warning',
      recommendation:'מומלץ לבדוק כל דוח חדש לפני תשלום',
      expiry:'מחיקת הנקודות: 4 שנים'},
-    {id:'three-month-suspension',min:36,max:70,title:'פסילה ל־3 חודשים ותאוריה',shortTitle:'פסילה',
+    {id:'three-month-suspension',min:36,max:70,title:'פסילה ל־3 חודשים ותיאוריה',shortTitle:'פסילה',
      description:'רשות הרישוי צפויה להטיל פסילה ולדרוש מעבר מבחן עיוני.',
      nextThreshold:72,color:'#D27F67',tone:'danger',
      recommendation:'יש לבחון את רישום הנקודות ללא דיחוי',
@@ -908,7 +908,7 @@
     els.tierGrid.innerHTML=POINTS_TIERS.map(function(t){
       var range=t.max===null?(t.min+'+'):(t.min===0?'0–'+t.max:t.min+'–'+t.max);
       return '<article class="tCard" data-tier="'+t.id+'">'+
-        '<span class="nowChip">המדרגה שלך</span>'+
+        '<span class="nowChip">המדרגה שלכם</span>'+
         '<div class="range">'+range+'</div>'+
         '<h3>'+t.title+'</h3>'+
         '<p>'+t.description+'</p>'+
@@ -1167,6 +1167,6 @@
     <a href="https://wa.me/972528822044">WhatsApp</a>
     <a class="lead" href="#aiTool">בדיקת תדפיס</a>
   </div>
-  <script src="/assets/site.js?v=20260918" defer></script>
+  <script src="/assets/site.js?v=20261226" defer></script>
 </body>
 </html>
