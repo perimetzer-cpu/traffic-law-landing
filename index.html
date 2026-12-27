@@ -280,8 +280,10 @@ body.mgScrolled .mg-nav .bmT{display:none}
 .bmH{position:absolute;bottom:100%;inset-inline-start:0;pointer-events:none;height:var(--h,84px);margin-bottom:var(--m,26px)}
 .bmH svg{direction:ltr;display:block;height:100%;width:auto;overflow:visible}.bmH path{fill:none;stroke-linejoin:round;stroke-linecap:round}
 .bmH .o path{stroke:#e9ba66;stroke-width:1.25px;vector-effect:non-scaling-stroke;stroke-dasharray:1 2}.bmH .f path{fill:#f0c873;fill-opacity:.07}
-.bmH .r path{stroke:#fff6e2;stroke-width:1.5;stroke-dasharray:.06 .94;filter:drop-shadow(0 0 2.5px #f0c873)}
-.bmH .w path{stroke:#fff6e2;stroke-width:1.6;stroke-dasharray:.05 2;opacity:0;filter:drop-shadow(0 0 2.5px #f0c873)}
+.bmH .r path{stroke:#fff6e2;stroke-width:calc(1.5px*var(--k,1));stroke-dasharray:.06 .94}
+/* ההילה מצוירת כקווים רחבים ולא כצל, כי ספארי לא מצייר צל על קו בתוך SVG; --k שומר על עובי האור כשהמונוגרמה קטנה */
+.bmH .g path{stroke:#f0c873;opacity:.09}.bmH .g1 path{stroke-width:calc(8px*var(--k,1))}.bmH .g2 path{stroke-width:calc(6.7px*var(--k,1))}.bmH .g3 path{stroke-width:calc(5.4px*var(--k,1))}.bmH .g4 path{stroke-width:calc(4.2px*var(--k,1))}.bmH .g5 path{stroke-width:calc(3px*var(--k,1))}
+.bmH .w path{stroke:#fff6e2;stroke-width:calc(1.6px*var(--k,1));stroke-dasharray:.05 2;opacity:0;filter:drop-shadow(0 0 2.5px #f0c873)}
 .opening .bmH{opacity:0}
   </style>
   <!-- הפתיחה: התחלה. להסרה: למחוק עד «הפתיחה: סוף» כאן, ואת הקטע המקביל אחרי תגית body -->
@@ -426,12 +428,12 @@ body.mgScrolled .mg-nav .bmT{display:none}
       </section>
     <script>(function(){var H=document.querySelector('.bmH'),v=H.firstElementChild,o=v.firstElementChild,c=H.parentNode,nav=document.querySelector('.mg-nav'),slow=pmsLogo.slow;
     function fit(){if(document.body.classList.contains('mgScrolled'))return;var wide=innerWidth>1024,g=c.getBoundingClientRect().top-nav.getBoundingClientRect().bottom,h=wide?Math.min(g*.58,132):innerWidth>600?66:42;
-      H.style.display=wide&&g<74?'none':'';H.style.setProperty('--h',h.toFixed(1)+'px');H.style.setProperty('--m',(wide?(g-h)*.46:16).toFixed(1)+'px')}
+      H.style.display=wide&&g<74?'none':'';H.style.setProperty('--h',h.toFixed(1)+'px');H.style.setProperty('--k',Math.max(1,80/h).toFixed(2));H.style.setProperty('--m',(wide?(g-h)*.46:16).toFixed(1)+'px')}
     fit();addEventListener('load',fit);addEventListener('resize',fit);addEventListener('scroll',function(){if(scrollY<4)fit()},{passive:true});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
     function add(k){var g=o.cloneNode(true);g.setAttribute('class',k);v.insertBefore(g,k==='f'?o:null)}
     function all(q,fn){[].forEach.call(H.querySelectorAll(q),fn)}
-    add('f');if(slow)return;add('w');add('r');
-    all('.r path',function(p,i){p.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:i===1||i===2?7000:11000,iterations:Infinity})});
+    add('f');if(slow)return;add('w');for(var n=1;n<6;n++)add('r g g'+n);add('r');
+    all('.r path',function(p,i){p.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:i%5===1||i%5===2?7000:11000,iterations:Infinity})});
     window.bmlHero={show:function(d,t){all('.f,.r',function(e){e.animate([{opacity:0},{opacity:1}],{duration:d,delay:t,fill:'backwards'})})}};
     if(document.documentElement.classList.contains('opening'))return;
     var E='cubic-bezier(.45,.05,.25,1)';all('.o path',function(p,i){p.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:1700,delay:350+i*90,easing:E,fill:'backwards'})});
